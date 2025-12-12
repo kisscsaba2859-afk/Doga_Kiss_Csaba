@@ -1,0 +1,7 @@
+C:\Users\tanulo\source\repos\Gyakorlati_munka_KCs\Gyakorlati_munka_KCs\bin\Debug\Gyakorlati_munka_KCs.exe.config
+C:\Users\tanulo\source\repos\Gyakorlati_munka_KCs\Gyakorlati_munka_KCs\bin\Debug\Gyakorlati_munka_KCs.exe
+C:\Users\tanulo\source\repos\Gyakorlati_munka_KCs\Gyakorlati_munka_KCs\bin\Debug\Gyakorlati_munka_KCs.pdb
+C:\Users\tanulo\source\repos\Gyakorlati_munka_KCs\Gyakorlati_munka_KCs\obj\Debug\Gyakorlati_munka_KCs.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\Gyakorlati_munka_KCs\Gyakorlati_munka_KCs\obj\Debug\Gyakorlati_munka_KCs.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\Gyakorlati_munka_KCs\Gyakorlati_munka_KCs\obj\Debug\Gyakorlati_munka_KCs.exe
+C:\Users\tanulo\source\repos\Gyakorlati_munka_KCs\Gyakorlati_munka_KCs\obj\Debug\Gyakorlati_munka_KCs.pdb
